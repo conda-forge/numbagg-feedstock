@@ -1,5 +1,5 @@
 {% set name = "numbagg" %}
-{% set version = "0.9.6" %}
+{% set version = "0.10.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/numbagg-{{ version }}.tar.gz
-  sha256: f0b9abde33622025f38c2a2a01896a17b295acd27fda2f9f744d057691a1371d
+  sha256: a682b004179b443ac60b7f365c0900474f28642e39590159489d4d0c81ea83c1
 
 build:
   noarch: python
